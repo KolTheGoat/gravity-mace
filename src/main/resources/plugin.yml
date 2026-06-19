@@ -1,0 +1,15 @@
+name: GravityMace
+version: ${version}
+main: com.modforge.gravitymace.GravityMacePlugin
+api-version: "1.21"
+author: ModForge
+description: Craftable mace that pulls enemies inward before launching them upward.
+commands:
+  gravitymace:
+    description: Gives the player Gravity Mace.
+    usage: /gravitymace
+    permission: gravitymace.give
+permissions:
+  gravitymace.give:
+    description: Allows giving Gravity Mace.
+    default: op
